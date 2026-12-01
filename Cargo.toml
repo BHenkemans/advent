@@ -1,0 +1,9 @@
+[workspace]
+resolver = "3"
+members = ["common", "20*"]
+
+[workspace.package]
+edition = "2024"
+
+[workspace.dependencies]
+common = { path = "common" }
