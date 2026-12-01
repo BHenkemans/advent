@@ -7,4 +7,6 @@ pub fn input(year: u16, day: u8) -> String {
         .join(format!("day{day:02}.txt"));
     fs::read_to_string(&path)
         .unwrap_or_else(|error| panic!("cannot read {}: {error}", path.display()))
+        .trim()
+        .to_owned()
 }
